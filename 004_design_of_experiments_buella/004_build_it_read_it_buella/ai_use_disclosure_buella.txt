@@ -1,0 +1,17 @@
+AI USE DISCLOSURE
+
+Activity: CHEM 13 – Activity 04: Build It, Read It
+
+AI TOOLS USED
+
+1. ChatGPT (OpenAI)
+   ChatGPT was used as a learning support tool to explain general Design of Experiments (DOE) concepts and statistical terminology, and to provide step-by-step guidance on how to navigate and use DOE Workbench. It was also used to improve the wording, grammar, and organization of written explanations.
+
+   ChatGPT was not used to perform the case data analysis or generate the activity's conclusions. The statistical analysis was carried out using DOE Workbench.
+
+2. Claude (Anthropic)
+   Claude was used to help create and develop the report template for organizing and presenting the activity.
+
+STUDENT RESPONSIBILITY
+
+The student is responsible for checking the data and calculations, understanding the software outputs, and ensuring the correctness of all models, interpretations, and explanations in the final submission. AI tools were used only as supplementary learning and writing support.
